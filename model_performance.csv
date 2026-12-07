@@ -1,0 +1,6 @@
+Model,RMSE,MAE,R2_Score
+Neural Network (MLP),286.27,209.23,0.887
+Linear Regression,289.39,205.62,0.8845
+Support Vector Regression,303.79,216.98,0.8728
+Random Forest,305.69,227.68,0.8712
+Gradient Boosting,319.92,239.04,0.8589
